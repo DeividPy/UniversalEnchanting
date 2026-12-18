@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/enchanting_table",
+  "textures": {
+    "top": "universal_enchanting:block/advanced_top",
+    "side": "universal_enchanting:block/advanced_side",
+    "bottom": "universal_enchanting:block/advanced_bottom",
+    "particle": "universal_enchanting:block/advanced_side"
+  }
+}

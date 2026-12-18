@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DAD",
+    "GBG",
+    "OOO"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:gold_ingot",
+    "B": "universal_enchanting:basic_enchanting_table",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "universal_enchanting:advanced_enchanting_table",
+    "count": 1
+  }
+}

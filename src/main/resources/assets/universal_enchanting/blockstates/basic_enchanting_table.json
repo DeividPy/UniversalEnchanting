@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "universal_enchanting:block/basic_enchanting_table"
+    }
+  }
+}

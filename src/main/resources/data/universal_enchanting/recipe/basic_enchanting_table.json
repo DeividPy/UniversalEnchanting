@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ILI",
+    "OEO",
+    "OOO"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "O": "minecraft:obsidian",
+    "E": "minecraft:enchanting_table"
+  },
+  "result": {
+    "id": "universal_enchanting:basic_enchanting_table",
+    "count": 1
+  }
+}
